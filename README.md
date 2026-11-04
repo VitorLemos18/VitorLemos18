@@ -23,8 +23,6 @@
 
 Sou desenvolvedor de sistemas focado na construção de aplicações web e infraestrutura back-end. Gosto de criar soluções eficientes, estruturar aplicações em servidores VPS e explorar novas tecnologias.
 
-- 🔭 Atualmente desenvolvendo com **Django** e **JavaScript**.
-- 🔐 Construindo minha base de conhecimentos em **Cibersegurança**.
 - 📍 Diretamente de Aracaju, Brasil.
 
 <br>
